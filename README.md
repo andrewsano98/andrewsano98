@@ -1,4 +1,8 @@
-## Hi there 👋
+# 🍀 Andrew Sano
+
+**`Digital Craftsman (Analyst/Builder/Creator)`**
+
+I’m a data-driven creator who designs and builds projects from the ground up — combining logic, creativity, and technical skill to solve meaningful problems.
 
 <!--
 **andrewsano98/andrewsano98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -11,6 +15,5 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
