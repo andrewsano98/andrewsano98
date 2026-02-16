@@ -1,6 +1,6 @@
-# 🍀 Andrew Sano
+# 🐦‍🔥 Andrew Sano
 
-**`Digital Craftsman (Analyst/Builder/Creator)`**
+**`Developer & Data Analyst`**
 
 I’m a data-driven creator who designs and builds projects from the ground up — combining logic, creativity, and technical skill to solve meaningful problems.
 
